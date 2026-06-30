@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://github.com/Maazashraf7.png" alt="Syed Maaz Ashraf" width="280" />
+  <img src="https://avatars.githubusercontent.com/u/181548318?v=4" alt="Mohd Kaif" width="280" />
 </p>
 
 <p align="center">
